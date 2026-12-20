@@ -1,0 +1,22 @@
+{
+    "id": 157,
+    "name": "Iron Oxide",
+    "author": "Ebie",
+    "creators": [
+        "Ebie"
+    ],
+    "verifier": "Maxler",
+    "verification": "https://youtu.be/CmYehC79tBg?si=H29__qhl9ISSK11H",
+    "percentToQualify": "100",
+    "rank": "Aquamarine",
+    "face": "ex4",
+    "quality": "Legendary",
+    "records": [
+            {
+            "user": "m4xy",
+            "link": "https://www.youtube.com/watch?v=4M2Cv7Gqksc",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "id": 106,
+    "name": "Slow Speed",
+    "author": "PulseGD",
+    "creators": [
+        "PulseGD"
+    ],
+    "verifier": "PulseGD",
+    "verification": "https://youtu.be/bRw0zW6OBJc",
+    "percentToQualify": "100",
+    "rank": "Copper",
+    "face": "e2",
+    "quality": "Featured",
+    "records": [
+            {
+            "user": "m4xy",
+            "link": "https://youtu.be/KfbbmGwZY14",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

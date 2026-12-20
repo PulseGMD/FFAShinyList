@@ -1,0 +1,22 @@
+{
+    "id": 130,
+    "name": "BeTrAyEd",
+    "author": "WaffliX",
+    "creators": [
+        "WaffliX"
+    ],
+    "verifier": "WaffliX",
+    "verification": "https://youtu.be/Ptq6x_3_g3U?si=n_pdcP6ecS5io9aw",
+    "percentToQualify": "100",
+    "rank": "Silver",
+    "face": "m2",
+    "quality": "Featured",
+    "records": [
+            {
+            "user": "m4xy",
+            "link": "https://youtu.be/KfbbmGwZY14",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
